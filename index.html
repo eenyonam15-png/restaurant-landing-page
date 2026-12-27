@@ -2,10 +2,65 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>My Restaurant</h1>
+    <header>
+        <h1><img src="images/logo.png" alt="My Restaurant"></h1>    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#about">| About</a>
+        <a href="#contact">| Contact</a>
+    </nav>
+     </header>
+     <main>
+        <section class="hero">
+            <h2>Taste home in every bite</h2>
+            <a class="button" href="#menu">View Menu</a>
+        </section>
+        
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="images/dish-jollof.jpg" alt="Jollof rice">
+                    <h3>Jollof Rice</h3>
+                    <p>GH₵45.00</p>
+                </article>
+                <!--copy the article block for more menu items -->
+                <article class="card">
+                    <img src="images/dish-waakye.jpg" alt="Waakye">
+                    <h3>Waakye</h3>
+                    <p>GH₵40.00</p>
+                </article>
+                <article class="card">
+                    <img src="images/dish-fufu.jpg" alt="Fufu and soup">
+                    <h3>Fufu and Soup</h3>
+                    <p>GH₵35.00</p>
+                </article>
+                <article class="card">
+                    <img src="images/dish-banku.jpg" alt="Banku and tilapia">
+                    <h3>Banku and Tilapia</h3>
+                    <p>GH₵50.00</p>
+                </article>
+            </div>
+        </section>
+         
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Welcome to My Restaurant! We serve delicious meals made from fresh ingredients. Our chefs are passionate about creating dishes that will delight your taste buds.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Open daily, 9am to 9pm.</p>
+            <p>Phone: (233) 55-037-7890</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Restaurant. All rights reserved.</p>
+    </footer>
 </body>
 </html>
